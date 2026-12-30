@@ -13,8 +13,8 @@
     "serve": "vite preview"
   },
   "devDependencies": {
-    "postcss-preset-env": "11.6.2",
-    "vite": "8.x"
+    "postcss-preset-env": "11.6.3",
+    "vite": "7.x"
   },
   "dependencies": {
     "open-props": "^1.7.23"

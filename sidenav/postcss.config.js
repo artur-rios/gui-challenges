@@ -39,9 +39,7 @@ const prod = {
         'gap-properties': false,
       }
     }),
-    cssnano({
-      preset: 'default'
-    }),
+    cssnano(),
   ]
 }
 

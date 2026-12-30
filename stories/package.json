@@ -22,8 +22,8 @@
   },
   "devDependencies": {
     "@ampproject/rollup-plugin-closure-compiler": "0.27.0",
-    "@babel/core": "^8.0.0",
-    "@babel/preset-env": "^8.0.0",
+    "@babel/core": "^7.29.13",
+    "@babel/preset-env": "^7.29.14",
     "@rollup/plugin-auto-install": "^3.0.5",
     "@rollup/plugin-babel": "^7.1.0",
     "@rollup/plugin-node-resolve": "^16.0.3",
@@ -37,7 +37,7 @@
     "postcss-import": "^17.0.1",
     "postcss-import-url": "^7.2.0",
     "postcss-loader": "^8.2.1",
-    "postcss-preset-env": "11.6.2",
+    "postcss-preset-env": "11.6.3",
     "rollup": "5.2.1",
     "rollup-plugin-postcss": "^4.0.2"
   }
