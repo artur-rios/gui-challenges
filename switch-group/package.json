@@ -14,7 +14,7 @@
   },
   "devDependencies": {
     "postcss-preset-env": "^11.6.2",
-    "vite": "7.x"
+    "vite": "8.x"
   },
   "dependencies": {
     "@csstools/postcss-global-data": "^4.0.0",
