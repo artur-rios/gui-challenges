@@ -15,6 +15,6 @@
   "devDependencies": {
     "postcss-easings": "4.x",
     "postcss-preset-env": "11.6.x",
-    "vite": "7.x"
+    "vite": "8.x"
   }
 }

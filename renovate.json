@@ -1,0 +1,47 @@
+{
+  "extends": [
+    "local>artur-rios/yggdrasil//renovate/default"
+  ],
+  "baseBranchPatterns": [
+    "main"
+  ],
+  "packageRules": [
+    {
+      "description": "The rollup demos compile through @rollup/plugin-babel, whose latest release (7.2.1) accepts @babel/core ^7 only: with Babel 8 `npm ci` stops with ERESOLVE. Hold Babel at 7 until the plugin supports 8.",
+      "matchManagers": [
+        "npm"
+      ],
+      "matchPackageNames": [
+        "@babel/core",
+        "@babel/preset-env"
+      ],
+      "allowedVersions": "<8"
+    },
+    {
+      "description": "glitch: Vite 8 minifies CSS with Lightning CSS, which stops on this demo's stylesheet (\"[lightningcss minify] Unexpected end of input\"). Hold Vite at 7 here until the stylesheet is rewritten for it.",
+      "matchManagers": [
+        "npm"
+      ],
+      "matchFileNames": [
+        "glitch/**"
+      ],
+      "matchPackageNames": [
+        "vite"
+      ],
+      "allowedVersions": "<8"
+    },
+    {
+      "description": "split-text: the stylesheet uses `@nest`, which the CSS Nesting specification dropped and newer postcss-preset-env releases refuse (\"`@nest` was removed from the CSS Nesting specification\"). Hold postcss-preset-env at 6.7 here until the stylesheet is rewritten.",
+      "matchManagers": [
+        "npm"
+      ],
+      "matchFileNames": [
+        "split-text/**"
+      ],
+      "matchPackageNames": [
+        "postcss-preset-env"
+      ],
+      "allowedVersions": "<7"
+    }
+  ]
+}

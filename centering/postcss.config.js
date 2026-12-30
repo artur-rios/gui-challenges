@@ -33,9 +33,7 @@ const prod = {
         'nesting-rules': { edition: '2021', noIsPseudoSelector: true },
       },
     }),
-    cssnano({
-      preset: 'default'
-    }),
+    cssnano(),
   ]
 }
 
